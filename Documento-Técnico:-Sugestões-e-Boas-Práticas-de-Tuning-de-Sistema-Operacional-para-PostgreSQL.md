@@ -151,5 +151,5 @@ log_rotation_age = 1d
 log_rotation_size = 0                     
 log_min_messages = error                  
 ```
-
-
+Arquivo postgresql.conf ajustado: 
+[Clique para baixar](https://raw.githubusercontent.com/tornis/reposit/refs/heads/main/postgresql.conf)
